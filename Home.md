@@ -8,3 +8,4 @@ It also includes snow drop effect and rain drop effect, which makes the effects 
 
 # How to
 
+First include the .js file to your page by adding <script src="src/js/ilha-shihaha/air-drop.js"></script>
